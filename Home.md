@@ -4,10 +4,9 @@ How To Configure Volley
 
 Open build.gradle(Module:app) (module level) and add the following dependencies;
 
-dependencies {
-    compile 'com.android.volley:volley:1.0.0'
-}
-And apply the plugin:
+   dependencies {
+      compile 'com.android.volley:volley:1.0.0'
+   }
 
 How to Use Volley
 
