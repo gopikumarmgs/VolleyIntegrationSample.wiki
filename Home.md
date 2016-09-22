@@ -1,14 +1,15 @@
-Welcome to the VolleyIntegrationSample wiki!
+# Welcome to the VolleyIntegrationSample wiki!
 
-How To Configure Volley
+## How To Configure Volley
 
 Open build.gradle(Module:app) (module level) and add the following dependencies;
+
 
   dependencies {
       compile 'com.android.volley:volley:1.0.0'
   }
 
-How to Use Volley
+## How to Use Volley
 
 Create a class extends Application Class and initiate Volley.newRequestQueue(this);
 
