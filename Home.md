@@ -1,5 +1,7 @@
 # Welcome to the VolleyIntegrationSample wiki!
 
+Volley is a networking library developed by Google and introduced during Google I/O 2013. The Networking class capable of working without interfering with the user experience.
+
 ## How To Configure Volley
 
 Open build.gradle(Module:app) (module level) and add the following dependencies;
